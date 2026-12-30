@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
   on the minimum supported interpreter.
 - The `pydantic` floor is now set per interpreter: 2.5.0 on Python 3.12, 2.8.2 on 3.13 and
   2.12.0 on 3.14, the first releases whose `pydantic-core` publishes wheels for each one.
-- Refreshed locked dependencies and pinned the mise version used by CI to 2026.11.4.
+- Refreshed locked dependencies and pinned the mise version used by CI to 2026.12.20.
 
 ### Added
 
